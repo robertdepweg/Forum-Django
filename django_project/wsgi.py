@@ -1,3 +1,7 @@
+# Name: Robert Depweg
+# Class: CIS 218
+# Date: 2025-9-26
+
 """
 WSGI config for django_project project.
 
